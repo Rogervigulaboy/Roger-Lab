@@ -1,3 +1,5 @@
 access.log
 devices.txt
+report.txt
+snapshot*.jpg
 reports/
