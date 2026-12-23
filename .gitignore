@@ -3,3 +3,9 @@ devices.txt
 report.txt
 snapshot*.jpg
 reports/
+devices.txt
+report.txt
+serverreport*.zip
+snapshot*.jpg
+reports/
+.venv/
